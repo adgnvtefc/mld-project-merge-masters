@@ -4,7 +4,8 @@
 # Each owner gets a checkout at ~/mld/<owner> on any host, so a shared instance needs no extra entry.
 
 [hosts.hanmo]
-instance_id = "i-0633595aaf52f5789"
+# i-0633595aaf52f5789 was terminated on 2026-11-21 (disk deleted). Put a new instance's ID here.
+instance_id = "i-REPLACE-terminated-2026-11-21"
 region = "us-east-1"
 user = "ubuntu"
 # Plain Ubuntu 26.04 image: NVIDIA driver 580-server installed by hand, Python in a venv made by ./lab setup
