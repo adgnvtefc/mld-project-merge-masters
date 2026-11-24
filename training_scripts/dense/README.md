@@ -10,6 +10,7 @@ validation are the same as the MoE run it controls. Use the same `--steps`, `--b
 | Script | Variant | Controls for |
 |---|---|---|
 | `../moe/heal.py --arch dense` | `heal-ce` | `moe` `heal-*` runs (training, next-token loss) |
+| `../moe/heal.py --arch dense --lr 1e-4 --warmup 200 --kd 0.5` | `heal-kd05-lr1e-4` | `moe` `heal-*-kd05` runs: the generalist distilled from each sequence's own expert (also a first Distillation data point) |
 
     ./lab run --method dense --variant heal-ce --hypothesis "..." --parent <moe run id> \
         -- python training_scripts/moe/heal.py --arch dense --out '$LAB_OUT'
