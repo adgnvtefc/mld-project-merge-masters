@@ -1,0 +1,44 @@
+{
+  "run_id": "20261130-1900_final_recipe_ay",
+  "method": "final",
+  "variant": "recipe",
+  "owner": "ay",
+  "hypothesis": "the standalone final script reproduces the chosen recipe: build fingerprint c8125bbd2bbcc065, about 99 minutes, dev within 0.005 of 2.8880",
+  "parents": [
+    "20261121-0736_routed_heal-all-rows8k-ffnlr03-kd05-1600_hz"
+  ],
+  "command": [
+    "/home/ubuntu/mld/venv/bin/python",
+    "training_scripts/final/train.py",
+    "--out",
+    "/home/ubuntu/mld/ay/runs/20261130-1900_final_recipe_ay"
+  ],
+  "host": "ayush",
+  "git_commit": "7d70fadc64c8bb30eb582197bae32361c92ca559",
+  "git_dirty": false,
+  "status": "done",
+  "pid": 1761,
+  "started": "2026-11-30T19:00:49Z",
+  "heartbeat": "2026-11-30T20:43:57Z",
+  "ended": "2026-11-30T20:43:57Z",
+  "exit_code": 0,
+  "train_seconds": 6012,
+  "a10g_hours": 1.6699,
+  "eval": {
+    "data": "dev",
+    "losses": {
+      "math": 2.7817936837673187,
+      "code": 2.804310488514602,
+      "medicine": 2.686419155448675,
+      "history": 3.2792012225836515
+    },
+    "mean": 2.887931137578562,
+    "parameters": 299994524,
+    "active_parameters": 148639294,
+    "causal": true,
+    "valid": true,
+    "window_mean_gap": 3.1013041734695435e-07,
+    "evaluated_at": "2026-11-30T20:43:56Z"
+  },
+  "progress": null
+}

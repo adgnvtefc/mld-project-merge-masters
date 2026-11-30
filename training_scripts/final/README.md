@@ -1,7 +1,7 @@
 # final
 Description: the submitted recipe, one standalone script from the provided files to --out in under 2 h
 Owner: both
-Status: script written and checked on CPU; not yet run on a GPU
+Status: script written; reproduces dev 2.888 on an A10G in 100 minutes; fresh-machine timing not done
 
 The recipe must run without ./lab (staff run it directly), fix every seed, and carry over only settings
 written into the script (at most 1 MB). Time it end to end on a fresh g5.xlarge with no network.
@@ -35,5 +35,7 @@ Checks so far:
 - **CPU, tiny models (November 30, 2026).** On fake two-layer models and fake pool files, `routed/heal.py` and `train.py`
   with the same settings gave the same build fingerprint, the same loss at every step, and bit-identical saved
   weights (130 tensors). The solution loads through `model_def.load_model`.
-- **Not done yet:** a run on an A10G. It should print fingerprint `c8125bbd2bbcc065`, follow the original run's
-  log (step 10 loss 1.5517), finish in about 99 minutes, and score within 0.005 of 2.8880 on dev.
+- **A10G, our instance (November 30, 2026), `results/20261130-1900_final_recipe_ay`.** Dev 2.8879 against 2.8880
+  (difference -0.00002 [-0.00006, +0.00002]). Fingerprint `c8125bbd2bbcc065`. Whole script 100.1 minutes (build 2.2,
+  training 97.7) with torch and the data already installed.
+- **Not done yet:** a fresh g5.xlarge, timed including its setup.
