@@ -1,0 +1,105 @@
+[    0.0s] settings: {"out": "/home/ubuntu/mld/ay/runs/20261130-1702_dense_heal-kd05-lr1e-4_ay", "arch": "dense", "shared": "mean5", "maps": 1, "lambda_settings": "", "train": "all", "expert_lr_mult": 1.0, "steps": 800, "batch_size": 32, "micro_batch": 4, "lr": 0.0001, "warmup": 200, "kd": 0.5, "weight_decay": 0.3816, "val_every": 100, "val_windows": 32, "router_windows": 32, "log_every": 10, "device": "cuda", "seed": 0}
+[   10.7s] distillation: weight 0.5 on KL(own expert || model), teachers expert_math, expert_code, expert_medicine, expert_history
+[   10.7s] dense: 125,226,240 parameters, 125,226,240 trained
+[   10.8s] optimizer groups: hidden (84,934,656, lr x0.25), embedding (40,170,240, lr x1), vector (121,344, lr x1)
+[   15.3s] step 0: pool-val dense  math 3.1508 | code 2.9851 | medicine 2.7285 | history 3.6575 | mean 3.1305
+/home/ubuntu/mld/venv/lib/python3.12/site-packages/torch/autograd/graph.py:865: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:330.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[   44.9s] step 10/800 | loss 1.7675 | kl 0.4238 | math 2.917 code 3.252 medicine 2.711 history 3.564 | lr 5.00e-06 | 22.1K tok/s | eta 39.1 min
+[   74.3s] step 20/800 | loss 1.7707 | kl 0.4471 | math 2.972 code 3.180 medicine 2.781 history 3.444 | lr 1.00e-05 | 22.2K tok/s | eta 38.4 min
+[  103.6s] step 30/800 | loss 1.8306 | kl 0.4368 | math 3.265 code 3.158 medicine 2.894 history 3.581 | lr 1.50e-05 | 22.3K tok/s | eta 37.8 min
+[  132.9s] step 40/800 | loss 1.8928 | kl 0.4323 | math 3.521 code 3.310 medicine 2.893 history 3.690 | lr 2.00e-05 | 22.3K tok/s | eta 37.2 min
+[  162.1s] step 50/800 | loss 1.7834 | kl 0.3959 | math 3.064 code 3.311 medicine 2.779 history 3.530 | lr 2.50e-05 | 22.3K tok/s | eta 36.7 min
+[  191.4s] step 60/800 | loss 1.7811 | kl 0.4149 | math 3.156 code 3.038 medicine 2.884 history 3.512 | lr 3.00e-05 | 22.3K tok/s | eta 36.2 min
+[  220.6s] step 70/800 | loss 1.8812 | kl 0.4680 | math 3.299 code 3.175 medicine 3.044 history 3.660 | lr 3.50e-05 | 22.3K tok/s | eta 35.7 min
+[  249.8s] step 80/800 | loss 1.7109 | kl 0.4075 | math 3.173 code 2.959 medicine 2.758 history 3.167 | lr 4.00e-05 | 22.4K tok/s | eta 35.2 min
+[  279.1s] step 90/800 | loss 1.8212 | kl 0.4252 | math 3.229 code 3.249 medicine 2.829 history 3.563 | lr 4.50e-05 | 22.4K tok/s | eta 34.7 min
+[  308.3s] step 100/800 | loss 1.7968 | kl 0.4245 | math 3.185 code 3.000 medicine 2.931 history 3.560 | lr 5.00e-05 | 22.4K tok/s | eta 34.2 min
+[  310.6s] step 100: pool-val dense  math 3.1302 | code 2.9700 | medicine 2.7344 | history 3.6509 | mean 3.1214
+[  339.8s] step 110/800 | loss 1.7783 | kl 0.3944 | math 3.082 code 3.170 medicine 2.721 history 3.675 | lr 5.50e-05 | 22.2K tok/s | eta 33.9 min
+[  369.0s] step 120/800 | loss 1.8395 | kl 0.4049 | math 3.269 code 3.273 medicine 2.825 history 3.729 | lr 6.00e-05 | 22.2K tok/s | eta 33.4 min
+[  398.1s] step 130/800 | loss 1.7823 | kl 0.4201 | math 2.869 code 3.197 medicine 2.866 history 3.647 | lr 6.50e-05 | 22.3K tok/s | eta 32.9 min
+[  427.3s] step 140/800 | loss 1.8050 | kl 0.4279 | math 2.939 code 3.250 medicine 2.882 history 3.658 | lr 7.00e-05 | 22.3K tok/s | eta 32.4 min
+[  456.5s] step 150/800 | loss 1.7461 | kl 0.4255 | math 3.042 code 3.112 medicine 2.598 history 3.516 | lr 7.50e-05 | 22.3K tok/s | eta 31.9 min
+[  485.6s] step 160/800 | loss 1.8116 | kl 0.4098 | math 3.299 code 3.208 medicine 3.066 history 3.280 | lr 8.00e-05 | 22.3K tok/s | eta 31.4 min
+[  514.8s] step 170/800 | loss 1.8375 | kl 0.4601 | math 3.267 code 3.247 medicine 2.910 history 3.436 | lr 8.50e-05 | 22.3K tok/s | eta 30.8 min
+[  543.9s] step 180/800 | loss 1.7853 | kl 0.4244 | math 3.097 code 3.009 medicine 2.843 history 3.636 | lr 9.00e-05 | 22.3K tok/s | eta 30.3 min
+[  573.0s] step 190/800 | loss 1.8155 | kl 0.4382 | math 3.157 code 2.947 medicine 3.023 history 3.644 | lr 9.50e-05 | 22.3K tok/s | eta 29.8 min
+[  602.2s] step 200/800 | loss 1.8005 | kl 0.4224 | math 2.939 code 3.281 medicine 2.822 history 3.672 | lr 1.00e-04 | 22.3K tok/s | eta 29.3 min
+[  604.5s] step 200: pool-val dense  math 3.1147 | code 2.9540 | medicine 2.7453 | history 3.6495 | mean 3.1159
+[  633.6s] step 210/800 | loss 1.7861 | kl 0.4267 | math 3.171 code 3.184 medicine 2.776 history 3.451 | lr 9.85e-05 | 22.3K tok/s | eta 29.0 min
+[  662.7s] step 220/800 | loss 1.8006 | kl 0.4273 | math 2.964 code 3.235 medicine 2.808 history 3.689 | lr 9.68e-05 | 22.3K tok/s | eta 28.4 min
+[  691.8s] step 230/800 | loss 1.7438 | kl 0.4124 | math 3.053 code 3.007 medicine 2.643 history 3.598 | lr 9.52e-05 | 22.3K tok/s | eta 27.9 min
+[  720.9s] step 240/800 | loss 1.7007 | kl 0.3806 | math 3.000 code 2.740 medicine 2.886 history 3.458 | lr 9.35e-05 | 22.3K tok/s | eta 27.4 min
+[  750.1s] step 250/800 | loss 1.8035 | kl 0.4219 | math 3.066 code 3.092 medicine 2.955 history 3.628 | lr 9.18e-05 | 22.3K tok/s | eta 26.9 min
+[  779.2s] step 260/800 | loss 1.7563 | kl 0.3987 | math 3.118 code 3.165 medicine 2.866 history 3.306 | lr 9.02e-05 | 22.3K tok/s | eta 26.4 min
+[  808.3s] step 270/800 | loss 1.8145 | kl 0.4055 | math 3.211 code 3.314 medicine 2.826 history 3.543 | lr 8.85e-05 | 22.3K tok/s | eta 25.9 min
+[  837.4s] step 280/800 | loss 1.7376 | kl 0.4055 | math 2.958 code 3.109 medicine 2.701 history 3.510 | lr 8.68e-05 | 22.3K tok/s | eta 25.4 min
+[  866.4s] step 290/800 | loss 1.8037 | kl 0.4389 | math 3.194 code 3.119 medicine 2.812 history 3.549 | lr 8.52e-05 | 22.3K tok/s | eta 24.9 min
+[  895.5s] step 300/800 | loss 1.8070 | kl 0.4296 | math 3.376 code 2.926 medicine 2.914 history 3.521 | lr 8.35e-05 | 22.3K tok/s | eta 24.5 min
+[  897.9s] step 300: pool-val dense  math 3.0968 | code 2.9380 | medicine 2.7427 | history 3.6357 | mean 3.1033
+[  927.0s] step 310/800 | loss 1.7686 | kl 0.3858 | math 3.110 code 3.249 medicine 2.818 history 3.428 | lr 8.18e-05 | 22.3K tok/s | eta 24.0 min
+[  956.1s] step 320/800 | loss 1.7713 | kl 0.3834 | math 3.204 code 3.006 medicine 2.926 history 3.500 | lr 8.02e-05 | 22.3K tok/s | eta 23.5 min
+[  985.1s] step 330/800 | loss 1.6936 | kl 0.3994 | math 2.905 code 2.795 medicine 2.774 history 3.477 | lr 7.85e-05 | 22.3K tok/s | eta 23.0 min
+[ 1014.2s] step 340/800 | loss 1.7509 | kl 0.3937 | math 3.155 code 3.130 medicine 2.853 history 3.295 | lr 7.68e-05 | 22.3K tok/s | eta 22.5 min
+[ 1043.3s] step 350/800 | loss 1.7235 | kl 0.3846 | math 3.115 code 3.138 medicine 2.661 history 3.336 | lr 7.52e-05 | 22.3K tok/s | eta 22.0 min
+[ 1072.4s] step 360/800 | loss 1.7722 | kl 0.4047 | math 3.085 code 3.124 medicine 2.879 history 3.472 | lr 7.35e-05 | 22.3K tok/s | eta 21.5 min
+[ 1101.5s] step 370/800 | loss 1.8280 | kl 0.3876 | math 3.109 code 3.342 medicine 2.989 history 3.634 | lr 7.18e-05 | 22.3K tok/s | eta 21.0 min
+[ 1130.6s] step 380/800 | loss 1.7654 | kl 0.3812 | math 3.040 code 3.117 medicine 2.798 history 3.644 | lr 7.02e-05 | 22.3K tok/s | eta 20.5 min
+[ 1159.7s] step 390/800 | loss 1.7605 | kl 0.3775 | math 2.880 code 3.086 medicine 2.905 history 3.704 | lr 6.85e-05 | 22.3K tok/s | eta 20.1 min
+[ 1188.7s] step 400/800 | loss 1.7357 | kl 0.3783 | math 2.986 code 3.095 medicine 2.873 history 3.418 | lr 6.68e-05 | 22.3K tok/s | eta 19.6 min
+[ 1191.1s] step 400: pool-val dense  math 3.0810 | code 2.9224 | medicine 2.7380 | history 3.6223 | mean 3.0909
+[ 1220.1s] step 410/800 | loss 1.7523 | kl 0.3776 | math 2.789 code 3.215 medicine 3.023 history 3.481 | lr 6.52e-05 | 22.3K tok/s | eta 19.1 min
+[ 1249.2s] step 420/800 | loss 1.7988 | kl 0.3958 | math 3.152 code 3.224 medicine 2.996 history 3.436 | lr 6.35e-05 | 22.3K tok/s | eta 18.6 min
+[ 1278.3s] step 430/800 | loss 1.7882 | kl 0.3784 | math 2.816 code 3.197 medicine 3.131 history 3.648 | lr 6.18e-05 | 22.3K tok/s | eta 18.1 min
+[ 1307.4s] step 440/800 | loss 1.8501 | kl 0.4082 | math 3.442 code 3.341 medicine 2.860 history 3.525 | lr 6.02e-05 | 22.3K tok/s | eta 17.6 min
+[ 1336.4s] step 450/800 | loss 1.7542 | kl 0.3785 | math 3.002 code 3.278 medicine 2.805 history 3.435 | lr 5.85e-05 | 22.3K tok/s | eta 17.1 min
+[ 1365.5s] step 460/800 | loss 1.7777 | kl 0.3743 | math 3.138 code 3.296 medicine 2.786 history 3.504 | lr 5.68e-05 | 22.3K tok/s | eta 16.6 min
+[ 1394.6s] step 470/800 | loss 1.7206 | kl 0.3711 | math 3.119 code 3.041 medicine 2.744 history 3.376 | lr 5.52e-05 | 22.3K tok/s | eta 16.1 min
+[ 1423.7s] step 480/800 | loss 1.7044 | kl 0.4100 | math 2.572 code 3.235 medicine 2.616 history 3.572 | lr 5.35e-05 | 22.3K tok/s | eta 15.6 min
+[ 1452.7s] step 490/800 | loss 1.8655 | kl 0.3841 | math 3.272 code 3.332 medicine 3.142 history 3.643 | lr 5.18e-05 | 22.3K tok/s | eta 15.2 min
+[ 1481.8s] step 500/800 | loss 1.7838 | kl 0.3767 | math 2.796 code 3.165 medicine 2.854 history 3.949 | lr 5.02e-05 | 22.3K tok/s | eta 14.7 min
+[ 1484.1s] step 500: pool-val dense  math 3.0712 | code 2.9039 | medicine 2.7322 | history 3.6135 | mean 3.0802
+[ 1513.2s] step 510/800 | loss 1.7217 | kl 0.3626 | math 3.003 code 3.209 medicine 2.751 history 3.361 | lr 4.85e-05 | 22.3K tok/s | eta 14.2 min
+[ 1542.3s] step 520/800 | loss 1.6987 | kl 0.3707 | math 2.928 code 3.013 medicine 2.730 history 3.436 | lr 4.68e-05 | 22.3K tok/s | eta 13.7 min
+[ 1571.4s] step 530/800 | loss 1.8237 | kl 0.3673 | math 3.278 code 3.393 medicine 2.853 history 3.595 | lr 4.52e-05 | 22.3K tok/s | eta 13.2 min
+[ 1600.4s] step 540/800 | loss 1.6715 | kl 0.3839 | math 2.945 code 2.975 medicine 2.685 history 3.233 | lr 4.35e-05 | 22.3K tok/s | eta 12.7 min
+[ 1629.5s] step 550/800 | loss 1.7365 | kl 0.3678 | math 2.996 code 3.345 medicine 2.791 history 3.289 | lr 4.18e-05 | 22.3K tok/s | eta 12.2 min
+[ 1658.6s] step 560/800 | loss 1.7180 | kl 0.3814 | math 2.638 code 3.222 medicine 2.711 history 3.647 | lr 4.02e-05 | 22.3K tok/s | eta 11.7 min
+[ 1687.6s] step 570/800 | loss 1.7492 | kl 0.3659 | math 2.991 code 3.243 medicine 2.760 history 3.535 | lr 3.85e-05 | 22.3K tok/s | eta 11.2 min
+[ 1716.7s] step 580/800 | loss 1.7652 | kl 0.3796 | math 3.232 code 3.182 medicine 2.876 history 3.313 | lr 3.68e-05 | 22.3K tok/s | eta 10.8 min
+[ 1745.8s] step 590/800 | loss 1.7387 | kl 0.3624 | math 3.202 code 3.017 medicine 2.695 history 3.545 | lr 3.52e-05 | 22.3K tok/s | eta 10.3 min
+[ 1774.8s] step 600/800 | loss 1.6943 | kl 0.3757 | math 2.882 code 3.036 medicine 2.710 history 3.423 | lr 3.35e-05 | 22.3K tok/s | eta 9.8 min
+[ 1777.2s] step 600: pool-val dense  math 3.0610 | code 2.8942 | medicine 2.7276 | history 3.6057 | mean 3.0721
+[ 1806.3s] step 610/800 | loss 1.7347 | kl 0.3502 | math 3.141 code 2.872 medicine 2.890 history 3.573 | lr 3.18e-05 | 22.3K tok/s | eta 9.3 min
+[ 1835.3s] step 620/800 | loss 1.7742 | kl 0.3829 | math 3.185 code 2.923 medicine 2.901 history 3.652 | lr 3.02e-05 | 22.3K tok/s | eta 8.8 min
+[ 1864.4s] step 630/800 | loss 1.6259 | kl 0.3406 | math 2.781 code 2.823 medicine 2.765 history 3.274 | lr 2.85e-05 | 22.3K tok/s | eta 8.3 min
+[ 1893.5s] step 640/800 | loss 1.6999 | kl 0.3500 | math 3.046 code 2.870 medicine 2.867 history 3.416 | lr 2.68e-05 | 22.3K tok/s | eta 7.8 min
+[ 1922.5s] step 650/800 | loss 1.7480 | kl 0.3619 | math 2.929 code 3.203 medicine 2.863 history 3.540 | lr 2.52e-05 | 22.3K tok/s | eta 7.3 min
+[ 1951.6s] step 660/800 | loss 1.6709 | kl 0.3721 | math 2.713 code 2.906 medicine 2.722 history 3.537 | lr 2.35e-05 | 22.3K tok/s | eta 6.8 min
+[ 1980.7s] step 670/800 | loss 1.7052 | kl 0.3572 | math 2.789 code 3.263 medicine 2.711 history 3.450 | lr 2.18e-05 | 22.3K tok/s | eta 6.4 min
+[ 2009.7s] step 680/800 | loss 1.7560 | kl 0.3590 | math 3.018 code 3.219 medicine 2.815 history 3.560 | lr 2.02e-05 | 22.3K tok/s | eta 5.9 min
+[ 2038.8s] step 690/800 | loss 1.7457 | kl 0.3676 | math 3.087 code 3.220 medicine 2.822 history 3.365 | lr 1.85e-05 | 22.3K tok/s | eta 5.4 min
+[ 2067.9s] step 700/800 | loss 1.7745 | kl 0.3731 | math 3.194 code 3.283 medicine 2.844 history 3.384 | lr 1.68e-05 | 22.3K tok/s | eta 4.9 min
+[ 2070.2s] step 700: pool-val dense  math 3.0544 | code 2.8865 | medicine 2.7246 | history 3.5976 | mean 3.0658
+[ 2099.3s] step 710/800 | loss 1.7353 | kl 0.3620 | math 2.985 code 3.051 medicine 2.968 history 3.431 | lr 1.52e-05 | 22.3K tok/s | eta 4.4 min
+[ 2128.3s] step 720/800 | loss 1.6463 | kl 0.3674 | math 2.921 code 2.903 medicine 2.887 history 2.990 | lr 1.35e-05 | 22.3K tok/s | eta 3.9 min
+[ 2157.4s] step 730/800 | loss 1.7113 | kl 0.3739 | math 3.070 code 3.032 medicine 2.672 history 3.421 | lr 1.18e-05 | 22.3K tok/s | eta 3.4 min
+[ 2186.5s] step 740/800 | loss 1.7394 | kl 0.3663 | math 2.838 code 2.908 medicine 3.169 history 3.535 | lr 1.02e-05 | 22.3K tok/s | eta 2.9 min
+[ 2215.5s] step 750/800 | loss 1.7308 | kl 0.3606 | math 2.978 code 3.249 medicine 2.777 history 3.400 | lr 8.50e-06 | 22.3K tok/s | eta 2.4 min
+[ 2244.6s] step 760/800 | loss 1.7907 | kl 0.3715 | math 2.969 code 3.370 medicine 2.871 history 3.630 | lr 6.83e-06 | 22.3K tok/s | eta 2.0 min
+[ 2273.6s] step 770/800 | loss 1.6523 | kl 0.3550 | math 2.923 code 2.727 medicine 2.885 history 3.263 | lr 5.17e-06 | 22.3K tok/s | eta 1.5 min
+[ 2302.7s] step 780/800 | loss 1.6902 | kl 0.3771 | math 2.907 code 3.040 medicine 2.554 history 3.512 | lr 3.50e-06 | 22.3K tok/s | eta 1.0 min
+[ 2331.8s] step 790/800 | loss 1.6951 | kl 0.3558 | math 3.202 code 2.919 medicine 2.606 history 3.411 | lr 1.83e-06 | 22.3K tok/s | eta 0.5 min
+[ 2360.8s] step 800/800 | loss 1.7167 | kl 0.3473 | math 3.281 code 2.804 medicine 2.855 history 3.405 | lr 1.67e-07 | 22.4K tok/s | eta 0.0 min
+[ 2363.2s] step 800: pool-val dense  math 3.0507 | code 2.8827 | medicine 2.7221 | history 3.5940 | mean 3.0624
+[ 2363.5s] saved /home/ubuntu/mld/ay/runs/20261130-1702_dense_heal-kd05-lr1e-4_ay (52.4M training tokens, 39.1 min)
+submission  2026-11-30 17:42 UTC | /home/ubuntu/mld/ay/runs/20261130-1702_dense_heal-kd05-lr1e-4_ay | NVIDIA A10G | torch 2.10.0+cu128
+parameters  125,226,240 (limit 300,000,000)
+active      about 123.5M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 3.0391 | code 3.0681 | medicine 2.7793 | history 3.4693 | mean 3.0889
+valid
+RESULT {"data": "dev", "losses": {"math": 3.0390625819563866, "code": 3.0681061651557684, "medicine": 2.7793384473770857, "history": 3.4692556150257587}, "mean": 3.08894070237875, "parameters": 125226240, "active_parameters": 123532032, "causal": true, "valid": true}
+wrote /home/ubuntu/mld/ay/runs/20261130-1702_dense_heal-kd05-lr1e-4_ay/submission.log
+per-window means match the official score within 8.75e-08

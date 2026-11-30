@@ -1,0 +1,53 @@
+{
+  "run_id": "20261124-1333_moe_heal-all-lr1e-4-elr03_ay",
+  "method": "moe",
+  "variant": "heal-all-lr1e-4-elr03",
+  "owner": "ay",
+  "hypothesis": "the lower learning rate alone accounts for part of the MoE's gain, separate from distillation",
+  "parents": [],
+  "command": [
+    "/home/ubuntu/mld/venv/bin/python3",
+    "training_scripts/moe/heal.py",
+    "--train",
+    "all",
+    "--lr",
+    "1e-4",
+    "--warmup",
+    "200",
+    "--expert-lr-mult",
+    "0.3",
+    "--out",
+    "/home/ubuntu/mld/ay/runs/20261124-1333_moe_heal-all-lr1e-4-elr03_ay"
+  ],
+  "host": "ayush",
+  "git_commit": "9d39d31ada7eb4b674a11249f4fa417567a57209",
+  "git_dirty": false,
+  "status": "done",
+  "pid": 3773,
+  "started": "2026-11-24T13:33:10Z",
+  "heartbeat": "2026-11-24T14:03:33Z",
+  "ended": "2026-11-24T14:03:33Z",
+  "exit_code": 0,
+  "train_seconds": 1719,
+  "a10g_hours": 0.4776,
+  "eval": {
+    "data": "dev",
+    "losses": {
+      "math": 2.852469690144062,
+      "code": 2.910628574900329,
+      "medicine": 2.7669782415032387,
+      "history": 3.3839632030576468
+    },
+    "mean": 2.978509927401319,
+    "parameters": 297596164,
+    "active_parameters": 124714752,
+    "causal": true,
+    "valid": true,
+    "window_mean_gap": 2.4586915969848633e-07,
+    "evaluated_at": "2026-11-24T14:03:33Z"
+  },
+  "progress": {
+    "step": 800,
+    "elapsed_s": 1717.0
+  }
+}
