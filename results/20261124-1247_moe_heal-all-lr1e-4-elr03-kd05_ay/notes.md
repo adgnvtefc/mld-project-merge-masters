@@ -24,8 +24,9 @@ Dev, with the difference and its paired bootstrap 95% interval (negative = this 
 | vs Stacks, same settings with distillation (2.8994) | +0.037 [+0.027, +0.046] | +0.065 [+0.058, +0.072] | +0.044 [+0.037, +0.050] | +0.050 [+0.043, +0.057] | +0.049 [+0.045, +0.053] |
 | windows better than generalist | 97% | 98% | 78% | 90% | |
 
-Stacks run: `20261121-0619_routed_heal-all-rows8k-ffnlr03-kd05_hz`. No distilled Trained Generalist yet (queued
-as `dense heal-kd05-lr1e-4`, not run).
+Stacks run: `20261121-0619_routed_heal-all-rows8k-ffnlr03-kd05_hz`. Distilled Trained Generalist:
+`20261130-1702_dense_heal-kd05-lr1e-4_ay` (3.0889, +0.141 against this run). FFNs frozen with distillation:
+`20261130-1743_moe_heal-shared-lr1e-4-kd05_ay` (2.9683, +0.020).
 
 Valid: 297,596,164 parameters, 124,714,752 active, causal. 2,627 s training (0.730 A10G-h).
 

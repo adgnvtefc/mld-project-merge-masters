@@ -7,7 +7,8 @@ Status: killed at step 390 of 800 | no dev score
 ## Outcome
 
 Not tested. Killed by hand (`./lab kill`) at step 390 so the instance could be stopped; no model was saved and
-it was not scored on dev. To be rerun from the start.
+it was not scored on dev. Rerun from the start as
+`20261130-1743_moe_heal-shared-lr1e-4-kd05_ay` (dev 2.9683).
 
 ## Observations
 
