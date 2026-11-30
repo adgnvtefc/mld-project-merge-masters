@@ -1,0 +1,39 @@
+{
+  "run_id": "20261124-1403_moe_heal-shared-lr1e-4-kd05_ay",
+  "method": "moe",
+  "variant": "heal-shared-lr1e-4-kd05",
+  "owner": "ay",
+  "hypothesis": "with the experts' FFNs frozen, distillation still helps the MoE",
+  "parents": [],
+  "command": [
+    "/home/ubuntu/mld/venv/bin/python3",
+    "training_scripts/moe/heal.py",
+    "--train",
+    "shared",
+    "--lr",
+    "1e-4",
+    "--warmup",
+    "200",
+    "--kd",
+    "0.5",
+    "--out",
+    "/home/ubuntu/mld/ay/runs/20261124-1403_moe_heal-shared-lr1e-4-kd05_ay"
+  ],
+  "host": "ayush",
+  "git_commit": "9d39d31ada7eb4b674a11249f4fa417567a57209",
+  "git_dirty": false,
+  "status": "killed",
+  "pid": 3942,
+  "started": "2026-11-24T14:03:51Z",
+  "heartbeat": "2026-11-24T14:23:49Z",
+  "ended": "2026-11-24T14:23:49Z",
+  "exit_code": -15,
+  "train_seconds": 1198,
+  "a10g_hours": 0.3328,
+  "eval": null,
+  "progress": {
+    "step": 390,
+    "tokens": 25559040,
+    "elapsed_s": 1191.3
+  }
+}

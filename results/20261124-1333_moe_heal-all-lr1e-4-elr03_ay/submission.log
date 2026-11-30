@@ -1,0 +1,7 @@
+submission  2026-11-24 14:01 UTC | /home/ubuntu/mld/ay/runs/20261124-1333_moe_heal-all-lr1e-4-elr03_ay | NVIDIA A10G | torch 2.10.0+cu128
+parameters  297,596,164 (limit 300,000,000)
+active      about 124.7M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 2.8525 | code 2.9106 | medicine 2.7670 | history 3.3840 | mean 2.9785
+valid
+RESULT {"data": "dev", "losses": {"math": 2.852469690144062, "code": 2.910628574900329, "medicine": 2.7669782415032387, "history": 3.3839632030576468}, "mean": 2.978509927401319, "parameters": 297596164, "active_parameters": 124714752, "causal": true, "valid": true}

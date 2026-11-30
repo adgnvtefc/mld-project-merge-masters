@@ -1,0 +1,52 @@
+[    0.0s] settings: {"out": "/home/ubuntu/mld/ay/runs/20261124-1403_moe_heal-shared-lr1e-4-kd05_ay", "arch": "moe", "shared": "mean5", "maps": 1, "lambda_settings": "", "train": "shared", "expert_lr_mult": 1.0, "steps": 800, "batch_size": 32, "micro_batch": 4, "lr": 0.0001, "warmup": 200, "kd": 0.5, "weight_decay": 0.3816, "val_every": 100, "val_windows": 32, "router_windows": 32, "log_every": 10, "device": "cuda", "seed": 0}
+[    6.5s] map relative residuals: math 0.295, code 0.313, medicine 0.299, history 0.325
+[   11.3s] distillation: weight 0.5 on KL(own expert || model), teachers expert_math, expert_code, expert_medicine, expert_history
+[   11.3s] moe: 297,596,164 parameters, 70,916,352 trained
+[   11.3s] optimizer groups: hidden (30,670,848, lr x0.25), embedding (40,170,240, lr x1), vector (75,264, lr x1)
+[   23.7s] step 0: pool-val oracle math 3.0626 | code 2.9801 | medicine 2.8878 | history 3.7484 | mean 3.1697
+[   23.7s] step 0: pool-val router math 3.0816 | code 2.9871 | medicine 2.9040 | history 3.7584 | mean 3.1828 | router accuracy 0.955
+[   53.3s] step 10/800 | loss 1.7585 | kl 0.3670 | math 2.791 code 3.242 medicine 2.856 history 3.711 | lr 5.00e-06 | 22.2K tok/s | eta 39.0 min
+[   82.8s] step 20/800 | loss 1.7173 | kl 0.3548 | math 2.826 code 3.093 medicine 2.871 history 3.528 | lr 1.00e-05 | 22.2K tok/s | eta 38.4 min
+[  112.3s] step 30/800 | loss 1.7664 | kl 0.3357 | math 3.146 code 3.066 medicine 3.015 history 3.561 | lr 1.50e-05 | 22.2K tok/s | eta 37.9 min
+[  141.8s] step 40/800 | loss 1.8001 | kl 0.3087 | math 3.387 code 3.183 medicine 2.935 history 3.662 | lr 2.00e-05 | 22.2K tok/s | eta 37.4 min
+[  171.3s] step 50/800 | loss 1.7155 | kl 0.2764 | math 3.018 code 3.185 medicine 2.870 history 3.545 | lr 2.50e-05 | 22.2K tok/s | eta 36.9 min
+[  200.8s] step 60/800 | loss 1.6837 | kl 0.2819 | math 3.004 code 2.923 medicine 2.935 history 3.480 | lr 3.00e-05 | 22.2K tok/s | eta 36.4 min
+[  230.3s] step 70/800 | loss 1.7395 | kl 0.2943 | math 3.076 code 2.985 medicine 3.101 history 3.577 | lr 3.50e-05 | 22.2K tok/s | eta 35.9 min
+[  259.8s] step 80/800 | loss 1.6067 | kl 0.2635 | math 3.016 code 2.824 medicine 2.831 history 3.128 | lr 4.00e-05 | 22.2K tok/s | eta 35.4 min
+[  289.3s] step 90/800 | loss 1.7047 | kl 0.2652 | math 3.135 code 3.130 medicine 2.854 history 3.457 | lr 4.50e-05 | 22.2K tok/s | eta 34.9 min
+[  318.8s] step 100/800 | loss 1.6631 | kl 0.2481 | math 3.020 code 2.830 medicine 2.982 history 3.480 | lr 5.00e-05 | 22.2K tok/s | eta 34.4 min
+[  324.0s] step 100: pool-val oracle math 2.9416 | code 2.8136 | medicine 2.7627 | history 3.5813 | mean 3.0248
+[  324.0s] step 100: pool-val router math 2.9562 | code 2.8250 | medicine 2.7766 | history 3.5921 | mean 3.0375 | router accuracy 0.956
+[  353.5s] step 110/800 | loss 1.6648 | kl 0.2343 | math 2.959 code 3.011 medicine 2.744 history 3.667 | lr 5.50e-05 | 21.9K tok/s | eta 34.5 min
+[  383.0s] step 120/800 | loss 1.7113 | kl 0.2409 | math 3.098 code 3.136 medicine 2.835 history 3.658 | lr 6.00e-05 | 21.9K tok/s | eta 33.9 min
+[  412.5s] step 130/800 | loss 1.6317 | kl 0.2386 | math 2.589 code 3.074 medicine 2.871 history 3.565 | lr 6.50e-05 | 21.9K tok/s | eta 33.4 min
+[  442.0s] step 140/800 | loss 1.6619 | kl 0.2458 | math 2.768 code 3.073 medicine 2.873 history 3.598 | lr 7.00e-05 | 21.9K tok/s | eta 32.9 min
+[  471.5s] step 150/800 | loss 1.5846 | kl 0.2346 | math 2.759 code 2.947 medicine 2.604 history 3.427 | lr 7.50e-05 | 22.0K tok/s | eta 32.3 min
+[  501.0s] step 160/800 | loss 1.6701 | kl 0.2229 | math 3.192 code 2.978 medicine 3.064 history 3.235 | lr 8.00e-05 | 22.0K tok/s | eta 31.8 min
+[  530.5s] step 170/800 | loss 1.6429 | kl 0.2410 | math 2.862 code 3.051 medicine 2.881 history 3.386 | lr 8.50e-05 | 22.0K tok/s | eta 31.3 min
+[  560.0s] step 180/800 | loss 1.6149 | kl 0.2246 | math 2.902 code 2.809 medicine 2.822 history 3.489 | lr 9.00e-05 | 22.0K tok/s | eta 30.8 min
+[  589.5s] step 190/800 | loss 1.6371 | kl 0.2229 | math 2.917 code 2.816 medicine 2.968 history 3.505 | lr 9.50e-05 | 22.0K tok/s | eta 30.3 min
+[  619.0s] step 200/800 | loss 1.6285 | kl 0.2202 | math 2.702 code 3.085 medicine 2.788 history 3.573 | lr 1.00e-04 | 22.0K tok/s | eta 29.8 min
+[  624.3s] step 200: pool-val oracle math 2.9083 | code 2.7664 | medicine 2.7269 | history 3.5326 | mean 2.9836
+[  624.3s] step 200: pool-val router math 2.9218 | code 2.7795 | medicine 2.7399 | history 3.5438 | mean 2.9963 | router accuracy 0.957
+[  653.8s] step 210/800 | loss 1.6116 | kl 0.2170 | math 2.913 code 3.026 medicine 2.750 history 3.336 | lr 9.85e-05 | 21.8K tok/s | eta 29.5 min
+[  683.3s] step 220/800 | loss 1.6173 | kl 0.2135 | math 2.726 code 3.022 medicine 2.772 history 3.565 | lr 9.68e-05 | 21.9K tok/s | eta 29.0 min
+[  712.8s] step 230/800 | loss 1.5715 | kl 0.2084 | math 2.849 code 2.831 medicine 2.611 history 3.448 | lr 9.52e-05 | 21.9K tok/s | eta 28.5 min
+[  742.3s] step 240/800 | loss 1.5537 | kl 0.1980 | math 2.879 code 2.595 medicine 2.839 history 3.324 | lr 9.35e-05 | 21.9K tok/s | eta 27.9 min
+[  771.8s] step 250/800 | loss 1.6327 | kl 0.2147 | math 2.816 code 2.919 medicine 2.972 history 3.496 | lr 9.18e-05 | 21.9K tok/s | eta 27.4 min
+[  801.3s] step 260/800 | loss 1.5750 | kl 0.1905 | math 2.925 code 2.953 medicine 2.809 history 3.152 | lr 9.02e-05 | 21.9K tok/s | eta 26.9 min
+[  830.8s] step 270/800 | loss 1.6407 | kl 0.1962 | math 2.950 code 3.173 medicine 2.778 history 3.440 | lr 8.85e-05 | 21.9K tok/s | eta 26.4 min
+[  860.3s] step 280/800 | loss 1.5627 | kl 0.1986 | math 2.739 code 2.943 medicine 2.668 history 3.357 | lr 8.68e-05 | 21.9K tok/s | eta 25.9 min
+[  889.8s] step 290/800 | loss 1.6120 | kl 0.2172 | math 2.999 code 2.913 medicine 2.769 history 3.346 | lr 8.52e-05 | 21.9K tok/s | eta 25.4 min
+[  919.3s] step 300/800 | loss 1.6000 | kl 0.1988 | math 3.131 code 2.708 medicine 2.871 history 3.296 | lr 8.35e-05 | 22.0K tok/s | eta 24.9 min
+[  924.5s] step 300: pool-val oracle math 2.8920 | code 2.7424 | medicine 2.7085 | history 3.5055 | mean 2.9621
+[  924.5s] step 300: pool-val router math 2.9084 | code 2.7562 | medicine 2.7201 | history 3.5160 | mean 2.9752 | router accuracy 0.957
+[  954.0s] step 310/800 | loss 1.6056 | kl 0.1935 | math 2.918 code 3.058 medicine 2.788 history 3.307 | lr 8.18e-05 | 21.8K tok/s | eta 24.5 min
+[  983.5s] step 320/800 | loss 1.6117 | kl 0.1887 | math 2.993 code 2.875 medicine 2.910 history 3.362 | lr 8.02e-05 | 21.8K tok/s | eta 24.0 min
+[ 1013.0s] step 330/800 | loss 1.5197 | kl 0.1946 | math 2.658 code 2.618 medicine 2.731 history 3.372 | lr 7.85e-05 | 21.9K tok/s | eta 23.5 min
+[ 1042.5s] step 340/800 | loss 1.5791 | kl 0.1903 | math 2.956 code 2.922 medicine 2.809 history 3.185 | lr 7.68e-05 | 21.9K tok/s | eta 23.0 min
+[ 1072.0s] step 350/800 | loss 1.5549 | kl 0.1809 | math 2.936 code 2.942 medicine 2.602 history 3.235 | lr 7.52e-05 | 21.9K tok/s | eta 22.5 min
+[ 1101.5s] step 360/800 | loss 1.5861 | kl 0.1918 | math 2.862 code 2.918 medicine 2.874 history 3.268 | lr 7.35e-05 | 21.9K tok/s | eta 22.0 min
+[ 1131.0s] step 370/800 | loss 1.6571 | kl 0.1887 | math 2.877 code 3.138 medicine 2.948 history 3.539 | lr 7.18e-05 | 21.9K tok/s | eta 21.4 min
+[ 1160.5s] step 380/800 | loss 1.5970 | kl 0.1810 | math 2.798 code 2.989 medicine 2.749 history 3.516 | lr 7.02e-05 | 21.9K tok/s | eta 20.9 min
+[ 1190.0s] step 390/800 | loss 1.5885 | kl 0.1768 | math 2.646 code 2.928 medicine 2.871 history 3.557 | lr 6.85e-05 | 21.9K tok/s | eta 20.4 min
