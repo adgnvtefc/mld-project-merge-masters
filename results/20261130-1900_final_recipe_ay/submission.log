@@ -1,0 +1,7 @@
+submission  2026-11-30 20:41 UTC | /home/ubuntu/mld/ay/runs/20261130-1900_final_recipe_ay | NVIDIA A10G | torch 2.10.0+cu128
+parameters  299,994,524 (limit 300,000,000)
+active      about 148.6M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 2.7818 | code 2.8043 | medicine 2.6864 | history 3.2792 | mean 2.8879
+valid
+RESULT {"data": "dev", "losses": {"math": 2.7817936837673187, "code": 2.804310488514602, "medicine": 2.686419155448675, "history": 3.2792012225836515}, "mean": 2.887931137578562, "parameters": 299994524, "active_parameters": 148639294, "causal": true, "valid": true}
